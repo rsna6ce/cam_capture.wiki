@@ -4,7 +4,7 @@
    * Global shutter
    * 90fps or more
    * MJPEG compatible
-* [YmilemY] 1MP 120fps Global Shutter USB Camera Module No Distortion Lens OV9281 Black White Webcam Global Shutter USB Camera **(recomended)**
+* **(recomended)**　[YmilemY] 1MP 120fps Global Shutter USB Camera Module No Distortion Lens OV9281 Black White Webcam Global Shutter USB Camera
   * https://amazon.co.jp/dp/B0CRHP3ZNR/
   * 7,999yen (as of 2024/03/22)
   * OV9281
